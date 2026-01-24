@@ -1,0 +1,769 @@
+{
+  "cell phone": {
+    "name": "Cell Phone",
+    "fun_fact_kid": "A cell phone is a magical device that lets you talk to people far away and play games!",
+    "fun_fact_pro": "A cell phone is a mobile communication device that uses cellular networks for voice and data transmission. Modern smartphones integrate computing, camera, GPS, and internet capabilities.",
+    "hazard": "Keep away from water and avoid dropping. Don't use while driving.",
+    "material": "Glass, aluminum, plastic, silicon",
+    "recyclability": "Highly recyclable - contains valuable metals",
+    "usage": "Communication, computing, photography, navigation, entertainment"
+  },
+  "laptop": {
+    "name": "Laptop Computer",
+    "fun_fact_kid": "A laptop is like a computer that you can carry around and use anywhere!",
+    "fun_fact_pro": "A laptop is a portable personal computer with integrated display, keyboard, and pointing device. Features include battery power, wireless connectivity, and various ports for peripherals.",
+    "hazard": "Handle gently, keep away from liquids, ensure proper ventilation",
+    "material": "Aluminum, plastic, glass, silicon, copper",
+    "recyclability": "Recyclable - contains precious metals and rare earth elements",
+    "usage": "Computing, work, education, entertainment, communication"
+  },
+  "television": {
+    "name": "Television",
+    "fun_fact_kid": "A TV shows moving pictures and sounds from far away places!",
+    "fun_fact_pro": "A television is an electronic device that receives and displays broadcast signals. Modern TVs use LCD, LED, or OLED technology for high-definition display.",
+    "hazard": "Keep away from water, ensure proper ventilation, avoid direct sunlight",
+    "material": "Glass, plastic, metal, silicon, rare earth elements",
+    "recyclability": "Recyclable - contains valuable materials",
+    "usage": "Entertainment, information, education, video conferencing"
+  },
+  "chair": {
+    "name": "Chair",
+    "fun_fact_kid": "A chair is furniture that helps you sit comfortably while eating or working!",
+    "fun_fact_pro": "A chair is a piece of furniture designed for sitting, typically with a backrest and four legs. Ergonomic chairs support proper posture and reduce strain.",
+    "hazard": "Check stability before sitting, avoid leaning back too far",
+    "material": "Wood, metal, plastic, fabric, leather",
+    "recyclability": "Depends on materials - wood and metal are recyclable",
+    "usage": "Seating, work, dining, relaxation, office furniture"
+  },
+  "couch": {
+    "name": "Couch",
+    "fun_fact_kid": "A couch is a big, comfy seat where you can sit with family and friends!",
+    "fun_fact_pro": "A couch is a long upholstered piece of furniture for seating multiple people. Often includes cushions and may convert to a bed.",
+    "hazard": "Check for stability, avoid jumping on it",
+    "material": "Wood frame, foam padding, fabric or leather upholstery",
+    "recyclability": "Mixed materials - frame recyclable, upholstery may not be",
+    "usage": "Seating, relaxation, sleeping, socializing"
+  },
+  "bed": {
+    "name": "Bed",
+    "fun_fact_kid": "A bed is where you sleep and have sweet dreams!",
+    "fun_fact_pro": "A bed is a piece of furniture used for sleeping and resting. Consists of a mattress on a frame, often with headboard and footboard.",
+    "hazard": "Ensure proper support, check for bed bugs regularly",
+    "material": "Wood or metal frame, foam or spring mattress, fabric",
+    "recyclability": "Frame recyclable, mattress disposal varies by material",
+    "usage": "Sleeping, resting, bedroom furniture"
+  },
+  "dining table": {
+    "name": "Dining Table",
+    "fun_fact_kid": "A dining table is where families eat meals together!",
+    "fun_fact_pro": "A dining table is a piece of furniture designed for eating meals. Typically rectangular or round, with seating for multiple people.",
+    "hazard": "Check stability, avoid placing hot items directly on surface",
+    "material": "Wood, glass, metal, composite materials",
+    "recyclability": "Depends on material - wood and metal are recyclable",
+    "usage": "Dining, work surface, social gatherings, storage"
+  },
+  "bottle": {
+    "name": "Bottle",
+    "fun_fact_kid": "A bottle holds drinks like water, juice, or milk!",
+    "fun_fact_pro": "A bottle is a container with a narrow neck and mouth, typically made of glass or plastic. Used for storing and dispensing liquids.",
+    "hazard": "Check for cracks, clean regularly, recycle when empty",
+    "material": "Glass, plastic (PET, HDPE), aluminum, ceramic",
+    "recyclability": "Highly recyclable - glass and plastic bottles",
+    "usage": "Liquid storage, drinking, food preservation, decoration"
+  },
+  "cup": {
+    "name": "Cup",
+    "fun_fact_kid": "A cup is a small container for drinking hot or cold drinks!",
+    "fun_fact_pro": "A cup is a small open container used for drinking. Typically cylindrical with a handle, made of ceramic, glass, or plastic.",
+    "hazard": "Check for cracks, avoid very hot liquids in thin cups",
+    "material": "Ceramic, glass, plastic, metal, paper",
+    "recyclability": "Depends on material - ceramic not recyclable, others are",
+    "usage": "Drinking, measuring, decoration, storage"
+  },
+  "bowl": {
+    "name": "Bowl",
+    "fun_fact_kid": "A bowl is a round container for eating cereal, soup, or ice cream!",
+    "fun_fact_pro": "A bowl is a round, deep dish used for serving food. Available in various sizes and materials for different culinary purposes.",
+    "hazard": "Check for cracks, avoid sudden temperature changes",
+    "material": "Ceramic, glass, plastic, wood, metal",
+    "recyclability": "Depends on material - ceramic not recyclable",
+    "usage": "Food serving, mixing, decoration, storage"
+  },
+  "fork": {
+    "name": "Fork",
+    "fun_fact_kid": "A fork is a tool with prongs for eating food!",
+    "fun_fact_pro": "A fork is an eating utensil with two or more prongs. Used for picking up and eating solid food, available in various sizes.",
+    "hazard": "Handle carefully to avoid injury, keep away from children",
+    "material": "Stainless steel, silver, plastic, wood",
+    "recyclability": "Metal forks are recyclable, plastic may not be",
+    "usage": "Eating, cooking, serving, food preparation"
+  },
+  "knife": {
+    "name": "Knife",
+    "fun_fact_kid": "A knife is a sharp tool for cutting food!",
+    "fun_fact_pro": "A knife is a cutting tool with a sharp blade and handle. Used for food preparation, cutting, and slicing various materials.",
+    "hazard": "Extremely sharp - handle with extreme care, keep away from children",
+    "material": "Stainless steel, carbon steel, ceramic, plastic handle",
+    "recyclability": "Metal blades recyclable, handles depend on material",
+    "usage": "Cutting, food preparation, cooking, utility tasks"
+  },
+  "spoon": {
+    "name": "Spoon",
+    "fun_fact_kid": "A spoon is a tool with a shallow bowl for eating soup or cereal!",
+    "fun_fact_pro": "A spoon is an eating utensil with a shallow bowl and handle. Used for eating liquid or semi-solid foods, measuring, and stirring.",
+    "hazard": "Generally safe, but check for sharp edges",
+    "material": "Stainless steel, silver, plastic, wood",
+    "recyclability": "Metal spoons are recyclable, plastic may not be",
+    "usage": "Eating, measuring, stirring, serving, cooking"
+  },
+  "book": {
+    "name": "Book",
+    "fun_fact_kid": "A book is full of stories, pictures, and knowledge!",
+    "fun_fact_pro": "A book is a written or printed work consisting of pages bound together. Contains information, stories, or reference material for education and entertainment.",
+    "hazard": "Handle pages gently, avoid water damage",
+    "material": "Paper, cardboard, glue, ink, sometimes leather",
+    "recyclability": "Paper books are recyclable, hardcovers may not be",
+    "usage": "Reading, education, reference, entertainment, decoration"
+  },
+  "pen": {
+    "name": "Pen",
+    "fun_fact_kid": "A pen is a tool for writing and drawing!",
+    "fun_fact_pro": "A pen is a writing instrument that applies ink to paper. Types include ballpoint, gel, fountain, and felt-tip pens.",
+    "hazard": "Don't put in mouth, keep away from children",
+    "material": "Plastic, metal, ink, felt tip",
+    "recyclability": "Plastic body recyclable, ink cartridges may not be",
+    "usage": "Writing, drawing, note-taking, art, communication"
+  },
+  "notebook": {
+    "name": "Notebook",
+    "fun_fact_kid": "A notebook is for writing down your thoughts and ideas!",
+    "fun_fact_pro": "A notebook is a book with blank or lined pages for writing notes, ideas, or records. Essential for organization and documentation.",
+    "hazard": "Handle pages gently, avoid water damage",
+    "material": "Paper, cardboard, spiral binding, sometimes plastic",
+    "recyclability": "Paper pages recyclable, binding depends on material",
+    "usage": "Note-taking, journaling, planning, education, record-keeping"
+  },
+  "scissors": {
+    "name": "Scissors",
+    "fun_fact_kid": "Scissors are sharp tools for cutting paper and fabric!",
+    "fun_fact_pro": "Scissors are cutting tools with two blades pivoted together. Used for cutting paper, fabric, hair, and other materials.",
+    "hazard": "Very sharp - handle with extreme care, keep away from children",
+    "material": "Stainless steel, carbon steel, plastic handles",
+    "recyclability": "Metal blades recyclable, plastic handles may not be",
+    "usage": "Cutting, crafting, hair cutting, medical procedures"
+  },
+  "clock": {
+    "name": "Clock",
+    "fun_fact_kid": "A clock tells you what time it is!",
+    "fun_fact_pro": "A clock is a device for measuring and displaying time. Can be analog with hands or digital with numbers, powered by electricity or batteries.",
+    "hazard": "Keep away from water, handle gently",
+    "material": "Plastic, metal, glass, electronic components",
+    "recyclability": "Electronic components recyclable, case depends on material",
+    "usage": "Timekeeping, alarm, decoration, scheduling"
+  },
+  "vase": {
+    "name": "Vase",
+    "fun_fact_kid": "A vase is a pretty container for holding flowers!",
+    "fun_fact_pro": "A vase is a decorative container, typically made of ceramic or glass, used for holding flowers or as a decorative object.",
+    "hazard": "Fragile - handle carefully to avoid breakage",
+    "material": "Ceramic, glass, metal, plastic, wood",
+    "recyclability": "Glass recyclable, ceramic not recyclable",
+    "usage": "Flower arrangement, decoration, storage, art display"
+  },
+  "teddy bear": {
+    "name": "Teddy Bear",
+    "fun_fact_kid": "A teddy bear is a soft, cuddly toy that's great for hugging!",
+    "fun_fact_pro": "A teddy bear is a stuffed toy bear, typically made of soft fabric and filled with stuffing. Popular children's toy and collectible.",
+    "hazard": "Check for loose parts, keep clean",
+    "material": "Fabric, stuffing, plastic eyes, thread",
+    "recyclability": "Fabric recyclable, stuffing may not be",
+    "usage": "Children's toy, comfort object, decoration, collectible"
+  },
+  "hair drier": {
+    "name": "Hair Dryer",
+    "fun_fact_kid": "A hair dryer blows warm air to dry your hair quickly!",
+    "fun_fact_pro": "A hair dryer is an electrical device that blows hot air to dry hair. Uses a motor and heating element to create warm airflow.",
+    "hazard": "Keep away from water, don't use near bathtub, unplug when not in use",
+    "material": "Plastic housing, metal heating element, electrical components",
+    "recyclability": "Electronic components recyclable, plastic housing recyclable",
+    "usage": "Hair drying, styling, quick drying of small items"
+  },
+  "toothbrush": {
+    "name": "Toothbrush",
+    "fun_fact_kid": "A toothbrush helps keep your teeth clean and healthy!",
+    "fun_fact_pro": "A toothbrush is a dental hygiene tool with bristles for cleaning teeth. Can be manual or electric, essential for oral health. Has a long handle and bristle head.",
+    "hazard": "Don't share, replace regularly, keep clean",
+    "material": "Plastic handle, nylon bristles, sometimes metal components",
+    "recyclability": "Plastic handle recyclable, bristles may not be",
+    "usage": "Dental hygiene, teeth cleaning, oral health maintenance",
+    "distinguishing_features": "Long handle, bristle head, typically 15-20cm long, used for oral hygiene"
+  },
+  "powder": {
+    "name": "Powder",
+    "fun_fact_kid": "Powder is a fine, soft substance that can be used for many things!",
+    "fun_fact_pro": "Powder is a dry, bulk solid composed of many very fine particles. Can be cosmetic, cleaning, cooking, or medicinal powder. Usually comes in containers or loose form.",
+    "hazard": "Avoid inhaling, keep away from eyes, check for allergies",
+    "material": "Various - talc, flour, baking soda, cosmetic ingredients",
+    "recyclability": "Depends on container, powder itself may not be recyclable",
+    "usage": "Cosmetics, cleaning, cooking, medicine, personal care",
+    "distinguishing_features": "Fine particles, usually in containers, soft texture, not elongated like toothbrush"
+  },
+  "car": {
+    "name": "Car",
+    "fun_fact_kid": "A car is a vehicle that takes you places on wheels!",
+    "fun_fact_pro": "A car is a motor vehicle with four wheels, powered by an internal combustion engine or electric motor. Used for personal transportation.",
+    "hazard": "Always wear seatbelts, follow traffic rules, maintain regularly",
+    "material": "Steel, aluminum, plastic, glass, rubber, electronic components",
+    "recyclability": "Highly recyclable - metals and many components",
+    "usage": "Personal transportation, cargo hauling, emergency services"
+  },
+  "bicycle": {
+    "name": "Bicycle",
+    "fun_fact_kid": "A bicycle is a two-wheeled vehicle you pedal to move!",
+    "fun_fact_pro": "A bicycle is a human-powered vehicle with two wheels, pedals, and a chain drive. Eco-friendly transportation and exercise equipment.",
+    "hazard": "Wear helmet, follow traffic rules, check brakes regularly",
+    "material": "Aluminum, steel, carbon fiber, rubber, plastic",
+    "recyclability": "Highly recyclable - metals and many components",
+    "usage": "Transportation, exercise, recreation, sport, delivery"
+  },
+  "motorcycle": {
+    "name": "Motorcycle",
+    "fun_fact_kid": "A motorcycle is a two-wheeled vehicle with a motor!",
+    "fun_fact_pro": "A motorcycle is a two-wheeled motor vehicle. More fuel-efficient than cars but requires more skill to operate safely.",
+    "hazard": "Wear protective gear, follow traffic rules, maintain regularly",
+    "material": "Steel, aluminum, plastic, rubber, electronic components",
+    "recyclability": "Highly recyclable - metals and many components",
+    "usage": "Transportation, recreation, sport, delivery, emergency services"
+  },
+  "bus": {
+    "name": "Bus",
+    "fun_fact_kid": "A bus is a big vehicle that carries many people!",
+    "fun_fact_pro": "A bus is a large motor vehicle designed to carry many passengers. Used for public transportation, school transport, and long-distance travel.",
+    "hazard": "Wait for complete stop before boarding, hold on while moving",
+    "material": "Steel, aluminum, plastic, glass, rubber, electronic components",
+    "recyclability": "Highly recyclable - metals and many components",
+    "usage": "Public transportation, school transport, long-distance travel"
+  },
+  "train": {
+    "name": "Train",
+    "fun_fact_kid": "A train runs on tracks and carries people and things!",
+    "fun_fact_pro": "A train is a series of connected vehicles that run on railway tracks. Powered by electricity or diesel, used for passenger and freight transport.",
+    "hazard": "Stay away from tracks, wait for complete stop, follow safety rules",
+    "material": "Steel, aluminum, glass, rubber, electronic components",
+    "recyclability": "Highly recyclable - metals and many components",
+    "usage": "Passenger transport, freight transport, commuting, long-distance travel"
+  },
+  "airplane": {
+    "name": "Airplane",
+    "fun_fact_kid": "An airplane flies through the sky and takes you to far places!",
+    "fun_fact_pro": "An airplane is a powered flying vehicle with fixed wings. Uses jet engines or propellers for propulsion, capable of long-distance travel.",
+    "hazard": "Follow all safety instructions, wear seatbelt, no electronic devices during takeoff/landing",
+    "material": "Aluminum, titanium, carbon fiber, glass, electronic components",
+    "recyclability": "Highly recyclable - metals and many components",
+    "usage": "Passenger transport, cargo transport, military, emergency services"
+  },
+  "boat": {
+    "name": "Boat",
+    "fun_fact_kid": "A boat floats on water and takes you across lakes and oceans!",
+    "fun_fact_pro": "A boat is a watercraft designed to float and move on water. Powered by oars, sails, or engines, used for transportation and recreation.",
+    "hazard": "Wear life jacket, check weather conditions, know safety procedures",
+    "material": "Fiberglass, aluminum, wood, plastic, steel",
+    "recyclability": "Depends on material - metals recyclable, fiberglass may not be",
+    "usage": "Water transportation, recreation, fishing, rescue operations"
+  },
+  "truck": {
+    "name": "Truck",
+    "fun_fact_kid": "A truck is a big vehicle that carries heavy things!",
+    "fun_fact_pro": "A truck is a large motor vehicle designed for transporting cargo. Varies in size from pickup trucks to semi-trailers.",
+    "hazard": "Maintain safe following distance, check blind spots, secure cargo",
+    "material": "Steel, aluminum, plastic, glass, rubber, electronic components",
+    "recyclability": "Highly recyclable - metals and many components",
+    "usage": "Cargo transport, construction, emergency services, delivery"
+  },
+  "dog": {
+    "name": "Dog",
+    "fun_fact_kid": "A dog is a loyal pet that loves to play and be your friend!",
+    "fun_fact_pro": "A dog is a domesticated canine, descended from wolves. Known for loyalty, intelligence, and companionship. Used for work, service, and as pets.",
+    "hazard": "Ask owner before approaching, be gentle, respect boundaries",
+    "material": "Organic - fur, skin, bones, muscles",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Companionship, service animal, security, hunting, therapy"
+  },
+  "cat": {
+    "name": "Cat",
+    "fun_fact_kid": "A cat is a soft, furry pet that purrs and loves to nap!",
+    "fun_fact_pro": "A cat is a small domesticated carnivorous mammal. Known for independence, agility, and hunting skills. Popular pet worldwide.",
+    "hazard": "Approach gently, respect space, avoid sudden movements",
+    "material": "Organic - fur, skin, bones, muscles",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Companionship, pest control, therapy animal, show animal"
+  },
+  "bird": {
+    "name": "Bird",
+    "fun_fact_kid": "A bird has feathers and can fly high in the sky!",
+    "fun_fact_pro": "A bird is a warm-blooded vertebrate with feathers, wings, and a beak. Most can fly, though some are flightless. Found worldwide.",
+    "hazard": "Don't approach wild birds, respect their space",
+    "material": "Organic - feathers, skin, bones, muscles",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Pest control, pollination, companionship, food source"
+  },
+  "horse": {
+    "name": "Horse",
+    "fun_fact_kid": "A horse is a big, strong animal that people can ride!",
+    "fun_fact_pro": "A horse is a large domesticated mammal used for riding, work, and sport. Known for strength, speed, and intelligence.",
+    "hazard": "Approach carefully, ask owner, respect the animal",
+    "material": "Organic - fur, skin, bones, muscles",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Riding, work, sport, therapy, companionship"
+  },
+  "apple": {
+    "name": "Apple",
+    "fun_fact_kid": "An apple is a crunchy, sweet fruit that's good for you!",
+    "fun_fact_pro": "An apple is a pomaceous fruit from the apple tree. Rich in fiber, vitamins, and antioxidants. Available in many varieties.",
+    "hazard": "Wash before eating, check for bruises, avoid seeds",
+    "material": "Organic - flesh, skin, seeds, stem",
+    "recyclability": "Compostable - organic material",
+    "usage": "Food, juice, cooking, baking, cider making"
+  },
+  "banana": {
+    "name": "Banana",
+    "fun_fact_kid": "A banana is a yellow fruit that's easy to peel and eat!",
+    "fun_fact_pro": "A banana is an elongated, edible fruit rich in potassium and vitamins. Grows in tropical regions and is a major food crop.",
+    "hazard": "Check ripeness, avoid overripe fruit, wash before eating",
+    "material": "Organic - flesh, skin, seeds",
+    "recyclability": "Compostable - organic material",
+    "usage": "Food, smoothies, baking, cooking, snacks"
+  },
+  "pizza": {
+    "name": "Pizza",
+    "fun_fact_kid": "Pizza is a delicious food with dough, cheese, and toppings!",
+    "fun_fact_pro": "Pizza is an Italian dish consisting of a flatbread base topped with cheese, tomato sauce, and various toppings, then baked.",
+    "hazard": "Check temperature before eating, avoid if allergic to ingredients",
+    "material": "Organic - dough, cheese, vegetables, meat",
+    "recyclability": "Compostable - organic material",
+    "usage": "Food, meal, party food, takeout, restaurant dish"
+  },
+  "sandwich": {
+    "name": "Sandwich",
+    "fun_fact_kid": "A sandwich is food between two slices of bread!",
+    "fun_fact_pro": "A sandwich is a food item consisting of fillings between slices of bread. Portable, customizable, and popular worldwide.",
+    "hazard": "Check ingredients for allergies, store properly",
+    "material": "Organic - bread, meat, vegetables, condiments",
+    "recyclability": "Compostable - organic material",
+    "usage": "Meal, snack, lunch, picnic food, quick meal"
+  },
+  "person": {
+    "name": "Person",
+    "fun_fact_kid": "A person is a human being like you and me!",
+    "fun_fact_pro": "A person is a human being, characterized by intelligence, consciousness, and social interaction. The most complex organism on Earth.",
+    "hazard": "Respect personal space, be kind and considerate",
+    "material": "Organic - skin, bones, muscles, organs",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Social interaction, work, family, community, society"
+  },
+  "backpack": {
+    "name": "Backpack",
+    "fun_fact_kid": "A backpack is a bag you wear on your back to carry things!",
+    "fun_fact_pro": "A backpack is a bag with two shoulder straps worn on the back. Used for carrying books, supplies, and personal items.",
+    "hazard": "Don't overload, distribute weight evenly, check straps",
+    "material": "Nylon, polyester, canvas, plastic, metal zippers",
+    "recyclability": "Mixed materials - some recyclable, some not",
+    "usage": "Carrying items, school, travel, hiking, work"
+  },
+  "handbag": {
+    "name": "Handbag",
+    "fun_fact_kid": "A handbag is a small bag for carrying personal things!",
+    "fun_fact_pro": "A handbag is a small bag carried by hand or over the shoulder. Used for carrying personal items like wallet, phone, and keys.",
+    "hazard": "Don't leave unattended, check for sharp edges",
+    "material": "Leather, fabric, plastic, metal hardware",
+    "recyclability": "Depends on materials - leather and metal recyclable",
+    "usage": "Carrying personal items, fashion accessory, organization"
+  },
+  "suitcase": {
+    "name": "Suitcase",
+    "fun_fact_kid": "A suitcase is a big bag for carrying clothes when traveling!",
+    "fun_fact_pro": "A suitcase is a rectangular bag with a handle, used for carrying clothes and personal items when traveling. Often has wheels and retractable handle.",
+    "hazard": "Don't exceed weight limits, secure properly, check locks",
+    "material": "Hard plastic, fabric, metal, wheels, zippers",
+    "recyclability": "Mixed materials - some recyclable, some not",
+    "usage": "Travel, storage, moving, business trips, vacations"
+  },
+  "watch": {
+    "name": "Watch",
+    "fun_fact_kid": "A watch tells you what time it is on your wrist!",
+    "fun_fact_pro": "A watch is a timepiece worn on the wrist. Can be analog with hands or digital with numbers, powered by battery or mechanical movement.",
+    "hazard": "Don't get wet unless waterproof, handle gently",
+    "material": "Metal, glass, plastic, leather, electronic components",
+    "recyclability": "Electronic components recyclable, case depends on material",
+    "usage": "Timekeeping, fashion accessory, fitness tracking, communication"
+  },
+  "camera": {
+    "name": "Camera",
+    "fun_fact_kid": "A camera takes pictures of special moments!",
+    "fun_fact_pro": "A camera is a device for capturing still images or video. Uses lenses to focus light onto a sensor or film, creating photographs.",
+    "hazard": "Handle gently, keep away from water, protect lens",
+    "material": "Plastic, metal, glass, electronic components",
+    "recyclability": "Electronic components recyclable, case depends on material",
+    "usage": "Photography, videography, documentation, art, journalism"
+  },
+  "lamp": {
+    "name": "Lamp",
+    "fun_fact_kid": "A lamp gives you light when it's dark!",
+    "fun_fact_pro": "A lamp is an electrical device that produces light. Consists of a light source, shade, and base, used for illumination and decoration.",
+    "hazard": "Don't touch hot bulbs, check electrical connections",
+    "material": "Metal, plastic, glass, fabric, electrical components",
+    "recyclability": "Electronic components recyclable, case depends on material",
+    "usage": "Illumination, decoration, reading, work lighting"
+  },
+  "umbrella": {
+    "name": "Umbrella",
+    "fun_fact_kid": "An umbrella keeps you dry when it rains!",
+    "fun_fact_pro": "An umbrella is a collapsible canopy supported by metal ribs, used for protection from rain or sun. Portable and weather-resistant.",
+    "hazard": "Don't use in strong wind, handle carefully when opening",
+    "material": "Fabric, metal ribs, plastic handle, spring mechanism",
+    "recyclability": "Mixed materials - metal recyclable, fabric may not be",
+    "usage": "Rain protection, sun protection, decoration, fashion"
+  },
+  "tie": {
+    "name": "Tie",
+    "fun_fact_kid": "A tie is a long piece of fabric worn around the neck!",
+    "fun_fact_pro": "A tie is a long piece of fabric worn around the neck, typically as part of formal attire. Tied in various knots for different occasions.",
+    "hazard": "Avoid getting caught in machinery, keep clean",
+    "material": "Silk, polyester, cotton, wool, synthetic fibers",
+    "recyclability": "Depends on material - natural fibers more recyclable",
+    "usage": "Formal attire, fashion accessory, professional dress, uniform"
+  },
+  "glasses": {
+    "name": "Glasses",
+    "fun_fact_kid": "Glasses help people see better!",
+    "fun_fact_pro": "Glasses are optical devices with lenses mounted in frames, worn to correct vision or protect eyes. Can be prescription or non-prescription.",
+    "hazard": "Handle gently, keep clean, don't share",
+    "material": "Glass or plastic lenses, metal or plastic frames",
+    "recyclability": "Frames recyclable, lenses may not be",
+    "usage": "Vision correction, eye protection, fashion accessory, reading"
+  },
+  "keyboard": {
+    "name": "Computer Keyboard",
+    "fun_fact_kid": "A keyboard helps you type letters and numbers into the computer!",
+    "fun_fact_pro": "A keyboard is an input device with keys for typing text, numbers, and commands. Modern keyboards use membrane or mechanical switches for tactile feedback.",
+    "hazard": "Keep clean, avoid liquid spills, use proper posture",
+    "material": "Plastic, metal springs, rubber membranes",
+    "recyclability": "Recyclable - contains plastic and metal components",
+    "usage": "Typing, data entry, gaming, programming, communication"
+  },
+  "mouse": {
+    "name": "Computer Mouse",
+    "fun_fact_kid": "A mouse helps you click and move things on the computer screen!",
+    "fun_fact_pro": "A mouse is a pointing device that detects two-dimensional motion relative to a surface. Modern mice use optical or laser sensors for precision tracking.",
+    "hazard": "Keep clean, avoid dropping, use on proper surface",
+    "material": "Plastic, metal, optical sensors, rubber",
+    "recyclability": "Recyclable - contains electronic components",
+    "usage": "Pointing, clicking, gaming, graphic design, navigation"
+  },
+  "traffic light": {
+    "name": "Traffic Light",
+    "fun_fact_kid": "A traffic light tells cars when to stop and go!",
+    "fun_fact_pro": "A traffic light is a signaling device positioned at road intersections to control traffic flow. Uses red, yellow, and green lights to direct vehicles and pedestrians safely.",
+    "hazard": "Don't run red lights, follow traffic signals",
+    "material": "Metal housing, LED lights, plastic lenses, electronic components",
+    "recyclability": "Electronic components recyclable, metal housing recyclable",
+    "usage": "Traffic control, road safety, intersection management"
+  },
+  "fire hydrant": {
+    "name": "Fire Hydrant",
+    "fun_fact_kid": "A fire hydrant helps firefighters get water to put out fires!",
+    "fun_fact_pro": "A fire hydrant is a connection point for firefighters to access water supply. Usually painted bright colors and located near streets for emergency access.",
+    "hazard": "Don't block access, call emergency services if damaged",
+    "material": "Cast iron, brass, steel, rubber gaskets",
+    "recyclability": "Metal components highly recyclable",
+    "usage": "Emergency water supply, firefighting, public safety"
+  },
+  "stop sign": {
+    "name": "Stop Sign",
+    "fun_fact_kid": "A stop sign tells drivers to stop completely!",
+    "fun_fact_pro": "A stop sign is a traffic sign that requires drivers to come to a complete stop. Usually octagonal and red with white lettering for maximum visibility.",
+    "hazard": "Always stop completely, check all directions before proceeding",
+    "material": "Aluminum, reflective coating, steel posts",
+    "recyclability": "Metal components recyclable",
+    "usage": "Traffic control, road safety, intersection management"
+  },
+  "parking meter": {
+    "name": "Parking Meter",
+    "fun_fact_kid": "A parking meter tells you how long you can park!",
+    "fun_fact_pro": "A parking meter is a device that collects payment for parking in a particular space. Can be mechanical or digital, often solar-powered.",
+    "hazard": "Don't tamper with, pay required fees",
+    "material": "Metal housing, electronic components, solar panels",
+    "recyclability": "Electronic components recyclable, metal recyclable",
+    "usage": "Parking management, revenue collection, urban planning"
+  },
+  "bench": {
+    "name": "Bench",
+    "fun_fact_kid": "A bench is a long seat where people can sit and rest!",
+    "fun_fact_pro": "A bench is a long seat for multiple people, typically made of wood or metal. Found in parks, public spaces, and outdoor areas for seating and rest.",
+    "hazard": "Check for stability, avoid sharp edges",
+    "material": "Wood, metal, concrete, plastic",
+    "recyclability": "Depends on material - wood and metal recyclable",
+    "usage": "Seating, public spaces, parks, waiting areas"
+  },
+  "sheep": {
+    "name": "Sheep",
+    "fun_fact_kid": "A sheep is a fluffy animal that gives us wool!",
+    "fun_fact_pro": "A sheep is a domesticated ruminant mammal raised for wool, meat, and milk. Known for their thick woolly coats and gentle nature.",
+    "hazard": "Approach gently, respect farm animals",
+    "material": "Organic - wool, skin, bones, muscles",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Wool production, meat, milk, farming, agriculture"
+  },
+  "cow": {
+    "name": "Cow",
+    "fun_fact_kid": "A cow gives us milk and says 'moo'!",
+    "fun_fact_pro": "A cow is a large domesticated mammal raised for milk, meat, and leather. Essential to agriculture and dairy production worldwide.",
+    "hazard": "Approach carefully, respect farm animals",
+    "material": "Organic - hide, bones, muscles, organs",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Dairy production, meat, leather, farming, agriculture"
+  },
+  "elephant": {
+    "name": "Elephant",
+    "fun_fact_kid": "An elephant is the biggest land animal and has a long trunk!",
+    "fun_fact_pro": "An elephant is the largest land mammal, known for its intelligence, memory, and distinctive trunk. Found in Africa and Asia, highly social animals.",
+    "hazard": "Keep distance, respect wildlife, don't approach",
+    "material": "Organic - skin, bones, muscles, ivory",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Wildlife conservation, tourism, cultural significance"
+  },
+  "bear": {
+    "name": "Bear",
+    "fun_fact_kid": "A bear is a big, strong animal that loves honey!",
+    "fun_fact_pro": "A bear is a large mammal found in various habitats worldwide. Known for strength, hibernation, and diverse species including grizzly, polar, and black bears.",
+    "hazard": "Keep distance, don't approach, respect wildlife",
+    "material": "Organic - fur, skin, bones, muscles",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Wildlife conservation, tourism, ecosystem balance"
+  },
+  "zebra": {
+    "name": "Zebra",
+    "fun_fact_kid": "A zebra is a horse with black and white stripes!",
+    "fun_fact_pro": "A zebra is an African equine with distinctive black and white striped patterns. Each zebra has unique stripe patterns, like fingerprints in humans.",
+    "hazard": "Keep distance, respect wildlife, don't approach",
+    "material": "Organic - fur, skin, bones, muscles",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Wildlife conservation, tourism, ecosystem balance"
+  },
+  "giraffe": {
+    "name": "Giraffe",
+    "fun_fact_kid": "A giraffe is the tallest animal and has a very long neck!",
+    "fun_fact_pro": "A giraffe is the tallest living terrestrial animal, known for its extremely long neck and legs. Native to Africa, feeds on leaves from tall trees.",
+    "hazard": "Keep distance, respect wildlife, don't approach",
+    "material": "Organic - fur, skin, bones, muscles",
+    "recyclability": "Not applicable - living organism",
+    "usage": "Wildlife conservation, tourism, ecosystem balance"
+  },
+  "frisbee": {
+    "name": "Frisbee",
+    "fun_fact_kid": "A frisbee is a flying disc you can throw and catch!",
+    "fun_fact_pro": "A frisbee is a gliding toy or sport disc, typically made of plastic. Used for recreational throwing and catching, as well as competitive sports like Ultimate Frisbee.",
+    "hazard": "Throw safely, avoid hitting people or animals",
+    "material": "Plastic, sometimes rubber",
+    "recyclability": "Plastic recyclable",
+    "usage": "Recreation, sports, outdoor games, exercise"
+  },
+  "skis": {
+    "name": "Skis",
+    "fun_fact_kid": "Skis help you slide down snowy mountains!",
+    "fun_fact_pro": "Skis are long, narrow equipment worn on feet for gliding over snow. Used for skiing sports, recreation, and transportation in snowy conditions.",
+    "hazard": "Wear proper safety gear, ski within ability level",
+    "material": "Wood, fiberglass, carbon fiber, metal edges",
+    "recyclability": "Mixed materials - some recyclable",
+    "usage": "Winter sports, recreation, transportation, competition"
+  },
+  "snowboard": {
+    "name": "Snowboard",
+    "fun_fact_kid": "A snowboard is like a skateboard for snow!",
+    "fun_fact_pro": "A snowboard is a board used for gliding on snow, similar to skiing but with both feet attached to a single board. Popular winter sport equipment.",
+    "hazard": "Wear safety gear, snowboard within ability level",
+    "material": "Wood core, fiberglass, plastic base, metal edges",
+    "recyclability": "Mixed materials - some recyclable",
+    "usage": "Winter sports, recreation, competition, freestyle"
+  },
+  "sports ball": {
+    "name": "Sports Ball",
+    "fun_fact_kid": "A sports ball is used for playing games and sports!",
+    "fun_fact_pro": "A sports ball is a spherical object used in various sports and games. Can be made of different materials and sizes depending on the sport.",
+    "hazard": "Use appropriate safety gear, play in designated areas",
+    "material": "Leather, rubber, synthetic materials, air",
+    "recyclability": "Depends on material - some recyclable",
+    "usage": "Sports, recreation, exercise, competition, games"
+  },
+  "kite": {
+    "name": "Kite",
+    "fun_fact_kid": "A kite flies high in the sky with the wind!",
+    "fun_fact_pro": "A kite is a tethered aircraft that flies in the wind. Made of lightweight materials and controlled by strings, used for recreation and sometimes scientific purposes.",
+    "hazard": "Fly in open areas, avoid power lines, check weather",
+    "material": "Fabric, paper, plastic, bamboo, string",
+    "recyclability": "Mixed materials - some recyclable",
+    "usage": "Recreation, art, scientific research, cultural events"
+  },
+  "baseball bat": {
+    "name": "Baseball Bat",
+    "fun_fact_kid": "A baseball bat is used to hit baseballs!",
+    "fun_fact_pro": "A baseball bat is a smooth wooden or metal club used to hit baseballs. Essential equipment in baseball and softball games.",
+    "hazard": "Use safely, don't swing near people, wear protective gear",
+    "material": "Wood (ash, maple), aluminum, composite materials",
+    "recyclability": "Metal bats recyclable, wood biodegradable",
+    "usage": "Baseball, softball, sports, recreation"
+  },
+  "baseball glove": {
+    "name": "Baseball Glove",
+    "fun_fact_kid": "A baseball glove helps catch baseballs!",
+    "fun_fact_pro": "A baseball glove is a leather mitt worn on the hand to catch baseballs. Essential equipment for fielders in baseball and softball.",
+    "hazard": "Keep clean, check for wear, use properly",
+    "material": "Leather, synthetic materials, padding, laces",
+    "recyclability": "Leather biodegradable, synthetic parts may not be",
+    "usage": "Baseball, softball, sports, recreation"
+  },
+  "skateboard": {
+    "name": "Skateboard",
+    "fun_fact_kid": "A skateboard is a board with wheels for riding!",
+    "fun_fact_pro": "A skateboard is a board with four wheels used for riding and performing tricks. Popular in skateboarding culture and street sports.",
+    "hazard": "Wear safety gear, skate in designated areas, learn basics first",
+    "material": "Wood deck, polyurethane wheels, metal trucks, grip tape",
+    "recyclability": "Mixed materials - some recyclable",
+    "usage": "Recreation, transportation, sport, art, culture"
+  },
+  "surfboard": {
+    "name": "Surfboard",
+    "fun_fact_kid": "A surfboard helps you ride waves in the ocean!",
+    "fun_fact_pro": "A surfboard is a long, narrow board used for riding ocean waves. Made of lightweight materials, essential equipment for surfing.",
+    "hazard": "Know water safety, use appropriate board for skill level",
+    "material": "Fiberglass, foam core, resin, sometimes wood",
+    "recyclability": "Mixed materials - some recyclable",
+    "usage": "Surfing, water sports, recreation, competition"
+  },
+  "tennis racket": {
+    "name": "Tennis Racket",
+    "fun_fact_kid": "A tennis racket is used to hit tennis balls!",
+    "fun_fact_pro": "A tennis racket is a sports equipment used to hit tennis balls. Consists of a handle and a frame with strings, essential for tennis and similar sports.",
+    "hazard": "Use safely, don't swing near people, maintain properly",
+    "material": "Graphite, carbon fiber, aluminum, synthetic strings",
+    "recyclability": "Mixed materials - some recyclable",
+    "usage": "Tennis, badminton, racquetball, sports, recreation"
+  },
+  "wine glass": {
+    "name": "Wine Glass",
+    "fun_fact_kid": "A wine glass is a special cup for drinking wine!",
+    "fun_fact_pro": "A wine glass is a stemmed glass designed for drinking wine. Shape and size vary depending on the type of wine, enhancing the drinking experience.",
+    "hazard": "Handle carefully, avoid breakage, don't use if chipped",
+    "material": "Glass, sometimes crystal, metal stem",
+    "recyclability": "Glass recyclable, metal stem recyclable",
+    "usage": "Wine drinking, dining, entertainment, hospitality"
+  },
+  "hot dog": {
+    "name": "Hot Dog",
+    "fun_fact_kid": "A hot dog is a sausage in a bun that's fun to eat!",
+    "fun_fact_pro": "A hot dog is a cooked sausage served in a sliced bun. Popular fast food item, often topped with condiments like mustard, ketchup, and relish.",
+    "hazard": "Check temperature before eating, avoid if allergic to ingredients",
+    "material": "Organic - meat, bread, condiments",
+    "recyclability": "Compostable - organic material",
+    "usage": "Food, fast food, snacks, sporting events, barbecues"
+  },
+  "donut": {
+    "name": "Donut",
+    "fun_fact_kid": "A donut is a sweet, round treat with a hole in the middle!",
+    "fun_fact_pro": "A donut is a sweet, deep-fried pastry typically ring-shaped with a hole in the center. Can be glazed, filled, or topped with various ingredients.",
+    "hazard": "Eat in moderation, check for allergies, avoid if stale",
+    "material": "Organic - flour, sugar, oil, eggs, flavorings",
+    "recyclability": "Compostable - organic material",
+    "usage": "Food, dessert, breakfast, snacks, treats"
+  },
+  "cake": {
+    "name": "Cake",
+    "fun_fact_kid": "A cake is a sweet dessert for special occasions!",
+    "fun_fact_pro": "A cake is a sweet baked dessert made from flour, sugar, eggs, and other ingredients. Often decorated and served at celebrations and special occasions.",
+    "hazard": "Check for allergies, eat in moderation, store properly",
+    "material": "Organic - flour, sugar, eggs, butter, flavorings",
+    "recyclability": "Compostable - organic material",
+    "usage": "Dessert, celebrations, baking, special occasions"
+  },
+  "potted plant": {
+    "name": "Potted Plant",
+    "fun_fact_kid": "A potted plant is a plant growing in a pot!",
+    "fun_fact_pro": "A potted plant is a plant grown in a container with soil. Used for decoration, air purification, and bringing nature indoors.",
+    "hazard": "Check if toxic, water appropriately, avoid overwatering",
+    "material": "Organic plant, soil, ceramic or plastic pot",
+    "recyclability": "Plant compostable, pot depends on material",
+    "usage": "Decoration, air purification, gardening, interior design"
+  },
+  "toilet": {
+    "name": "Toilet",
+    "fun_fact_kid": "A toilet is where you go to the bathroom!",
+    "fun_fact_pro": "A toilet is a plumbing fixture used for the disposal of human waste. Essential bathroom fixture with flushing mechanism and water supply.",
+    "hazard": "Keep clean, use properly, maintain plumbing",
+    "material": "Ceramic, porcelain, metal hardware, plastic components",
+    "recyclability": "Ceramic not recyclable, metal parts recyclable",
+    "usage": "Sanitation, hygiene, bathroom fixture, waste disposal"
+  },
+  "tv": {
+    "name": "Television",
+    "fun_fact_kid": "A TV shows moving pictures and sounds!",
+    "fun_fact_pro": "A television is an electronic device that receives and displays broadcast signals. Modern TVs use LCD, LED, or OLED technology for high-definition display.",
+    "hazard": "Keep away from water, ensure proper ventilation, avoid direct sunlight",
+    "material": "Glass, plastic, metal, silicon, rare earth elements",
+    "recyclability": "Electronic components recyclable, some materials valuable",
+    "usage": "Entertainment, information, education, video conferencing"
+  },
+  "remote": {
+    "name": "Remote Control",
+    "fun_fact_kid": "A remote control lets you change channels without getting up!",
+    "fun_fact_pro": "A remote control is a device used to operate electronic equipment from a distance. Uses infrared or radio signals to control TVs, audio systems, and other devices.",
+    "hazard": "Keep away from children, replace batteries properly",
+    "material": "Plastic housing, electronic components, batteries",
+    "recyclability": "Electronic components recyclable, batteries need special disposal",
+    "usage": "Device control, entertainment, convenience, automation"
+  },
+  "microwave": {
+    "name": "Microwave Oven",
+    "fun_fact_kid": "A microwave heats food really fast!",
+    "fun_fact_pro": "A microwave oven is a kitchen appliance that uses microwave radiation to heat food quickly. Common in modern kitchens for reheating and cooking.",
+    "hazard": "Don't put metal inside, check food temperature, use microwave-safe containers",
+    "material": "Metal housing, glass door, electronic components, plastic interior",
+    "recyclability": "Electronic components recyclable, metal recyclable",
+    "usage": "Food heating, cooking, kitchen appliance, convenience"
+  },
+  "oven": {
+    "name": "Oven",
+    "fun_fact_kid": "An oven bakes cookies and cakes!",
+    "fun_fact_pro": "An oven is a kitchen appliance used for baking, roasting, and heating food. Can be gas, electric, or convection, essential for cooking and baking.",
+    "hazard": "Don't touch hot surfaces, use oven mitts, check food temperature",
+    "material": "Metal, glass, insulation, electronic components",
+    "recyclability": "Metal recyclable, electronic components recyclable",
+    "usage": "Baking, roasting, cooking, food preparation, kitchen"
+  },
+  "toaster": {
+    "name": "Toaster",
+    "fun_fact_kid": "A toaster makes bread crispy and brown!",
+    "fun_fact_pro": "A toaster is a small kitchen appliance that browns bread by exposing it to radiant heat. Common breakfast appliance for making toast.",
+    "hazard": "Don't put metal inside, unplug when not in use, clean regularly",
+    "material": "Metal housing, heating elements, plastic components",
+    "recyclability": "Metal recyclable, electronic components recyclable",
+    "usage": "Food preparation, breakfast, kitchen appliance, convenience"
+  },
+  "sink": {
+    "name": "Sink",
+    "fun_fact_kid": "A sink is where you wash your hands and dishes!",
+    "fun_fact_pro": "A sink is a bowl-shaped plumbing fixture used for washing hands, dishes, and other items. Essential kitchen and bathroom fixture with water supply and drainage.",
+    "hazard": "Keep clean, don't put large objects down drain, maintain plumbing",
+    "material": "Ceramic, stainless steel, porcelain, metal hardware",
+    "recyclability": "Metal parts recyclable, ceramic not recyclable",
+    "usage": "Washing, cleaning, hygiene, kitchen, bathroom"
+  },
+  "refrigerator": {
+    "name": "Refrigerator",
+    "fun_fact_kid": "A refrigerator keeps food cold and fresh!",
+    "fun_fact_pro": "A refrigerator is a large kitchen appliance that keeps food cold to prevent spoilage. Uses refrigeration cycle to maintain low temperatures.",
+    "hazard": "Keep clean, check temperature, maintain properly",
+    "material": "Metal housing, plastic interior, insulation, electronic components",
+    "recyclability": "Metal recyclable, electronic components recyclable",
+    "usage": "Food storage, preservation, kitchen appliance, cooling"
+  }
+}
