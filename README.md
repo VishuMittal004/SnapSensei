@@ -30,7 +30,7 @@ minor ist phase updated/
 ├─ create_analytics_db.py        # Helper for analytics DB
 ├─ analyze_datasets.py           # Dataset analytics
 ├─ detection_analytics.db        # SQLite DB (if created)
-└─ venv/                         # Virtual environment (do not commit)
+└─ venv/                         # Virtual environment
 ```
 
 ---
@@ -156,8 +156,7 @@ Visual overlays display detections, the locked target, and an info panel. When l
 ---
 
 ## License
-Add your preferred license (e.g., MIT) here.
-
+Licensed by JIIT.
 ---
 
 ## Acknowledgements
@@ -165,3 +164,4 @@ Add your preferred license (e.g., MIT) here.
 - OpenRouter
 - OpenCV, PyTorch, numpy
 - SpeechRecognition, pyttsx3
+
